@@ -1,0 +1,5 @@
+# Runtime: standard library only. There is nothing to install to run this repo.
+#
+# Optional tooling (not required):
+pytest>=8.0        # the suite also runs with `python -m unittest discover -s tests`
+ruff>=0.5          # linting
